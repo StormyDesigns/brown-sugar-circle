@@ -212,11 +212,11 @@ main { min-height: calc(100vh - 88px); position: relative; z-index: 2; }
 }
 .hub-link:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 rgba(45, 22, 15, .95); background: #9f542b; }
 .hub-link:active { transform: translate(4px, 4px); box-shadow: none; }
-.hub-link-featured { background: var(--yellow); color: var(--brown-deep); border-color: var(--brown-deep); }
-.hub-link-featured:hover { background: #edc766; }
+.link-hub > .hub-link:nth-child(even) { background: var(--yellow); color: var(--brown-deep); border-color: var(--brown-deep); }
+.link-hub > .hub-link:nth-child(even):hover { background: #edc766; }
 .hub-link-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: rgba(250, 225, 202, .16); font-family: "BSC Display", Georgia, serif; font-size: 23px; font-weight: 900; }
 .hub-link-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.hub-link-featured .hub-link-icon { background: var(--brown); color: var(--yellow); }
+.link-hub > .hub-link:nth-child(even) .hub-link-icon { background: var(--brown); color: var(--yellow); }
 .hub-link strong, .hub-link small { display: block; }
 .hub-link strong { font-size: 15px; line-height: 1.25; }
 .hub-link small { margin-top: 3px; color: inherit; opacity: .86; font-size: 12px; font-weight: 600; line-height: 1.3; }
